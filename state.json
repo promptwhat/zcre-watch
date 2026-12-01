@@ -2284,6 +2284,21 @@
    "dt": "2026-11-30T04:03:11.000Z",
    "text": "maximusdoong\n다들 월요일 감상평 한번씩 남겨주고가\n@zcre.co.kr",
    "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DgZA4GTElsE": {
+   "dt": "2026-12-01T03:27:59.000Z",
+   "text": "공일님의 SeedAudio1.5 영상 요약\n오픈 기념으로 70% 할인 중이랍니다💕💕🫶\nlee01_ai",
+   "kind": "o"
+  },
+  "https://www.threads.com/@lee01_ai/post/DgZAS_PD9cv": {
+   "dt": "2026-12-01T03:24:14.000Z",
+   "text": "lee01_ai\nZCRE NEXT🖤🐦‍⬛\n나는 왜 가볍게 만들려고 시작한 영상에 3,620 크레딧을 쓰고 있는가…🫠",
+   "kind": "o"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DgY-wZlEhPd": {
+   "dt": "2026-12-01T03:09:27.000Z",
+   "text": "트레일러 이벤트 참여해주신 분들 전원에게 3,000 크레딧 지급 중입니다 1차 지급 완료 후 크레딧 못 받으신 분들에게 지급됩니다!!",
+   "kind": "o"
   }
  },
  "events": {
@@ -2417,6 +2432,24 @@
   "2026-10-30 23:59|d1"
  ],
  "feed": [
+  {
+   "at": "2026-12-01T13:07:58.373388+09:00",
+   "kind": "혜택",
+   "title": "트레일러 이벤트 참여해주신 분들 전원에게 3,000 크레딧 지급 중입니다 1차 지급 완료 후 크레딧 못 받으신 분들에게 지급됩니다!!",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DgY-wZlEhPd"
+  },
+  {
+   "at": "2026-12-01T13:07:58.373388+09:00",
+   "kind": "혜택",
+   "title": "lee01_ai",
+   "url": "https://www.threads.com/@lee01_ai/post/DgZAS_PD9cv"
+  },
+  {
+   "at": "2026-12-01T13:07:58.373388+09:00",
+   "kind": "혜택",
+   "title": "공일님의 SeedAudio1.5 영상 요약",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DgZA4GTElsE"
+  },
   {
    "at": "2026-11-30T22:20:12.773748+09:00",
    "kind": "사이트 업데이트",
@@ -2998,29 +3031,11 @@
    "kind": "새 글",
    "title": "sequence_ai",
    "url": "https://www.threads.com/@sequence_ai/post/De0x3AFDJ9V"
-  },
-  {
-   "at": "2026-11-17T02:06:24.487520+09:00",
-   "kind": "새 글",
-   "title": "sequence_ai",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DfzhCNZEtGG"
-  },
-  {
-   "at": "2026-11-17T02:06:24.487520+09:00",
-   "kind": "혜택",
-   "title": "시퀀스님의(",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DfzgxcRAn8w"
-  },
-  {
-   "at": "2026-11-17T02:06:24.487520+09:00",
-   "kind": "새 글",
-   "title": "torontogoorineh",
-   "url": "https://www.threads.com/@torontogoorineh/post/DfxWuidoNPD"
   }
  ],
  "update_block": "2026년 11월 29일\n11월 29일 업데이트\n수정\nMAGI-2 콘텐츠 정책 안내\n 입력이 안전 검토에서 거절되면 콘텐츠 정책 사유와 입력을 바꿔 다시 시도할 수 있다는 안내를 보여드려요.\n수정\n캔버스 이전 생성 결과 표시\n 실행 기록이 50개를 넘는 캔버스에서도 각 카드의 마지막 생성 결과를 다시 열거나 새로고침한 뒤 확인할 수 있어요.\n개선\n캔버스 예상 크레딧 확인\n 다른 작업이 입력 자료를 확인 중이면 오류를 띄우는 대신 해당 카드의 예상 크레딧을 자동으로 다시 확인해요. 이전 생성 결과를 참고 자료로 다시 쓸 때는 이미 확인한 크기와 길이를 재사용해요.\n개선\n사용량 조회·화면 표시\n 기간을 지정해 사용량을 조회할 때 더 빠르게 불러오도록 개선했어요. ‘내 이용 현황’은 탭을 바꿔도 화면 폭을 유지해요.",
  "banners": [],
- "checked": "2026-11-30T22:20:12.773748+09:00",
+ "checked": "2026-12-01T13:07:58.373388+09:00",
  "fail_day": "2026-11-23",
- "ok": "2026-11-30T22:20:12.773748+09:00"
+ "ok": "2026-12-01T13:07:58.373388+09:00"
 }
