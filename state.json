@@ -2524,6 +2524,26 @@
    "dt": "2026-12-10T01:40:32.000Z",
    "text": "한마디씩 하시면 바이트플러스 담당자들이 읽는디고 합니다🫶",
    "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DgxhmajkqC0": {
+   "dt": "2026-12-10T15:55:42.000Z",
+   "text": "내일 밤! 심심한 지크크들 에크크에서 공부도 하고 놀아보아요\n12월 12일 (토)\n오후 8:00 ~ 오후 10:00",
+   "kind": "n"
+  },
+  "https://www.threads.com/@oyuo_o_/post/DgxhEBdEoGo": {
+   "dt": "2026-12-10T15:52:46.000Z",
+   "text": "oyuo_o_\n와 이거 어케 만들었냐,,,\n힉스필드 본선 간 사람이 지크로 ",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DgwzZSUkhYE": {
+   "dt": "2026-12-10T09:11:57.000Z",
+   "text": "X에서 찌라시로 Seedance 2.6 소식 떴는데??\n와 우리는 진짜 모르겠다... 진짜 모르겠다고...",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/Dgw0GtHklI3": {
+   "dt": "2026-12-10T09:18:09.000Z",
+   "text": "우린 정말 모른다고 지크크들",
+   "kind": "n"
   }
  },
  "events": {
@@ -2662,6 +2682,30 @@
   "2026-10-30 23:59|d1"
  ],
  "feed": [
+  {
+   "at": "2026-12-11T07:26:28.823757+09:00",
+   "kind": "새 글",
+   "title": "우린 정말 모른다고 지크크들",
+   "url": "https://www.threads.com/@zcre.co.kr/post/Dgw0GtHklI3"
+  },
+  {
+   "at": "2026-12-11T07:26:28.823757+09:00",
+   "kind": "새 글",
+   "title": "X에서 찌라시로 Seedance 2.6 소식 떴는데??",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DgwzZSUkhYE"
+  },
+  {
+   "at": "2026-12-11T07:26:28.823757+09:00",
+   "kind": "새 글",
+   "title": "oyuo_o_",
+   "url": "https://www.threads.com/@oyuo_o_/post/DgxhEBdEoGo"
+  },
+  {
+   "at": "2026-12-11T07:26:28.823757+09:00",
+   "kind": "새 글",
+   "title": "내일 밤! 심심한 지크크들 에크크에서 공부도 하고 놀아보아요",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DgxhmajkqC0"
+  },
   {
    "at": "2026-12-10T14:58:57.958042+09:00",
    "kind": "새 글",
@@ -3237,35 +3281,11 @@
    "kind": "혜택",
    "title": "차달소 진짜 달리는 씬 프롬프트 스톡에 입고되었습니다 나 울어 진짜!!!!! 여러분도 달려보세요🫶",
    "url": "https://www.threads.com/@zcre.co.kr/post/DgEssZqkhz2"
-  },
-  {
-   "at": "2026-11-23T22:42:53.059780+09:00",
-   "kind": "새 글",
-   "title": "공급사에서 목소리 등록기능을 실명인증 하에 제공하도록 안내하고 있어 지크에서는 목소리 등록 기능을 ZCRE NEXT와 연결할 예정입니다🐰🤍",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgE8DhZks6D"
-  },
-  {
-   "at": "2026-11-23T22:42:53.059780+09:00",
-   "kind": "새 글",
-   "title": "대본을 넣고, 표현을 더하고, 완성된 음성을 받아보세요🎧",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgE8DMMEpu_"
-  },
-  {
-   "at": "2026-11-23T22:42:53.059780+09:00",
-   "kind": "새 글",
-   "title": "목소리를 고르고, 어떻게 말할지 정해주세요🐰",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgE8CwxkvmC"
-  },
-  {
-   "at": "2026-11-23T22:42:53.059780+09:00",
-   "kind": "새 글",
-   "title": "비공개 테스트에서 ElevenLabs v4보다 TTS에서 높은 점수를 기록한 Tyche.",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgE6-figlo_"
   }
  ],
  "update_block": "2026년 12월 7일\n12월 7일 업데이트\n신규\nZCUT 앰배서더 신청\n 지크 상단의 ZCUT 메뉴에서 앰배서더에 신청할 수 있어요. 신청 페이지에서 접수 상태와 선정 결과도 확인할 수 있어요.\n수정\n캔버스 프롬프트 입력 칸\n 영상 단계의 설정이 많을 때 프롬프트 입력 칸이 접혀 글을 쓸 수 없던 문제를 수정했어요. Vivix W1.2와 Wan 3.0처럼 설정이 긴 모델에서도 입력 칸을 사용할 수 있어요.\n개선\n캔버스 Vivix 참고 자료 안내\n 연결한 참고 자료가 Vivix W1.2 조건에 맞지 않으면 파일 길이·용량·형식 등 어떤 조건을 확인해야 하는지 알려드려요.\n수정\n그룹 이동 후 공용 크레딧\n 예산이 있는 그룹을 나간 뒤에도 이전 그룹의 사용 제한이 남아 팀 공용 크레딧을 쓰지 못하던 문제를 수정했어요.",
  "banners": [],
- "checked": "2026-12-10T14:58:57.958042+09:00",
+ "checked": "2026-12-11T07:26:28.823757+09:00",
  "fail_day": "2026-12-05",
- "ok": "2026-12-10T14:58:57.958042+09:00"
+ "ok": "2026-12-11T07:26:28.823757+09:00"
 }
