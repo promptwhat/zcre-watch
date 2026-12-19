@@ -2789,6 +2789,36 @@
    "dt": "2026-12-18T13:02:19.000Z",
    "text": "3/5 프롬프트를 얼마나 잘 따를까? | 27초 · 4K\n동작 순서, 화풍과 의상이 바뀌는 타이밍, 마지막 반전까지 지시한 데모예요. 0:11부터 0:23까지 그림체와 옷은 바뀌는데 하던 동작은 끊기지 않아요. 마지막에 카메라가 뒤로 빠지면서 숨겨둔 장면이 드러납니다.",
    "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhI1pPFAiZP": {
+   "dt": "2026-12-19T17:14:36.000Z",
+   "text": "지크에 Kling 4.5 ZCRE-OMNI가 공개됐습니다 🐰\n며칠 전 클링에서 재밌는 메일이 하나 왔습니다.\n첫 프레임 한 장으로도 Omni처럼 여러 레퍼런스를 활용할 수 있다는 건데요.",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhIwLhPksod": {
+   "dt": "2026-12-19T16:25:38.000Z",
+   "text": "기능 업데이트 공지 준비하면서 할 수 있는 것..\n= 찌라시 수집 \n구글이 영상 AI 쪽에서 뭔가 준비하고 있는 것 같아요 👀",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhIwCpvEmAq": {
+   "dt": "2026-12-19T16:24:25.000Z",
+   "text": "구글이 영상 AI 쪽에서 뭔가 준비하고 있는 것 같아요 👀\nGemini Omni 1.3\nGemini Omni 1.5",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhIwDVMkgQg": {
+   "dt": "2026-12-19T16:24:31.000Z",
+   "text": "👀 Gemini Omni Flash 1.3 출시 임박설\n가장 최근인 12월 18일까지도 해외 AI 소식통 TestingCatalog의 출시 예상 목록에 이름을 올린 모델이에요.\n현재 돌고 있는 얘기는",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhIwDtSki16": {
+   "dt": "2026-12-19T16:24:34.000Z",
+   "text": "👀 근데 갑자기 Gemini Omni Flash 1.5가 등장합니다.\n12월 2일과 8일, 해외에서 구글 Flow 내부 코드에 이런 이름이 발견됐다는 글이 올라왔어요.\nomni_flash_1_5_vertex",
+   "kind": "n"
+  },
+  "https://www.threads.com/@zcre.co.kr/post/DhIwEMbkjw8": {
+   "dt": "2026-12-19T16:24:38.000Z",
+   "text": "👀 그리고 개인적으로 제일 궁금한 Gemini Omni Pro\n지금까지 구글이 공개한 옴니 모델은 전부 Flash였잖아요?\n그런데 11월 5일, 구글 내부에서 Omni Pro를 발견했다는 해외 유출 계정의 글이 올라왔어요.",
+   "kind": "n"
   }
  },
  "events": {
@@ -2933,6 +2963,42 @@
   "2026-12-17 18:00|d1"
  ],
  "feed": [
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "👀 그리고 개인적으로 제일 궁금한 Gemini Omni Pro",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhIwEMbkjw8"
+  },
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "👀 근데 갑자기 Gemini Omni Flash 1.5가 등장합니다.",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhIwDtSki16"
+  },
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "👀 Gemini Omni Flash 1.3 출시 임박설",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhIwDVMkgQg"
+  },
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "구글이 영상 AI 쪽에서 뭔가 준비하고 있는 것 같아요 👀",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhIwCpvEmAq"
+  },
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "기능 업데이트 공지 준비하면서 할 수 있는 것..",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhIwLhPksod"
+  },
+  {
+   "at": "2026-12-20T02:20:24.545928+09:00",
+   "kind": "새 글",
+   "title": "지크에 Kling 4.5 ZCRE-OMNI가 공개됐습니다 🐰",
+   "url": "https://www.threads.com/@zcre.co.kr/post/DhI1pPFAiZP"
+  },
   {
    "at": "2026-12-19T02:51:37.977038+09:00",
    "kind": "새 글",
@@ -3496,47 +3562,11 @@
    "kind": "새 글",
    "title": "귀여운 고양이와…귀여운 고양이와…귀여운 고양이… 새로운 디지털 상품과…ZCRE EARN…",
    "url": "https://www.threads.com/@zcre.co.kr/post/DghXJdDEu64"
-  },
-  {
-   "at": "2026-12-04T04:27:55.572577+09:00",
-   "kind": "사이트 업데이트",
-   "title": "2026년 12월 2일",
-   "url": "https://zcre.co.kr/updates"
-  },
-  {
-   "at": "2026-12-03T02:54:06.732836+09:00",
-   "kind": "새 글",
-   "title": "SeedTTS 3.0 영어, 중국어 TTS분야 1위 기념!!! SeedAudio 1.5와 비교해보았답니다",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgcA4FqAt5w"
-  },
-  {
-   "at": "2026-12-03T02:54:06.732836+09:00",
-   "kind": "혜택",
-   "title": " 앗 싸다!",
-   "url": "https://www.threads.com/@zcre.co.kr/post/Dgce7TKEpny"
-  },
-  {
-   "at": "2026-12-03T02:54:06.732836+09:00",
-   "kind": "새 글",
-   "title": "파딱 붙으면 프사 바로 못 바꿔서 아쉬운 마음에",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgdCGYHkngJ"
-  },
-  {
-   "at": "2026-12-03T02:54:06.732836+09:00",
-   "kind": "혜택",
-   "title": "HappyWAN 곧 오나",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgdB_M_EkeD"
-  },
-  {
-   "at": "2026-12-02T07:43:56.792614+09:00",
-   "kind": "새 글",
-   "title": "이번 주에는 NEXT의 도전작 신청란과 광고 협업에 참여할 수 있는 플랫폼 기능도 공개할 예정이에요🐰🛠️",
-   "url": "https://www.threads.com/@zcre.co.kr/post/DgZ0a_hkkVO"
   }
  ],
  "update_block": "2026년 12월 13일\n12월 13일 업데이트\n신규\n크리젠 첫 달 60% 할인\n 지크 개인 유료 구독자는 크리젠 월간 요금제 첫 달에 적용되는 60% 할인 쿠폰을 받을 수 있어요. 디지털 상품의 크리젠 제휴 카드에서 확인할 수 있어요.\n신규\nHappyWan 결과에서 배경음악 제거\n HappyWan·HappyWan Prime 결과에서 ‘배경음악 제거’를 누르고 예상 크레딧을 확인할 수 있어요. 음악을 뺀 영상은 같은 작업에 새 결과로 저장되고 원본도 남아요. 프레임 보간한 결과에도 사용할 수 있어요.\n신규\n크리에이터 블로그 좋아요·공유\n 블로그 글에 좋아요를 누르거나 링크를 공유할 수 있어요. 목록에서는 최신순·좋아요순·조회순으로 글을 볼 수 있고, 공개 글에서 신고도 할 수 있어요.\n신규\n블로그 작성자 이름 설정\n ‘내 블로그’에서 공개 글에 표시할 작성자 이름을 정할 수 있어요. 이름을 바꾸면 이미 발행한 글에도 바로 반영돼요.\n개선\nPopow 설정 안내 링크\n 구독 완료 화면이나 Popow 이용 내역에서 ‘ZCRE 연결 방법 자세히 보기’를 누르면 같은 탭에서 연결 가이드로 이동해요.",
  "banners": [],
- "checked": "2026-12-19T21:41:17.373346+09:00",
+ "checked": "2026-12-20T02:20:24.545928+09:00",
  "fail_day": "2026-12-05",
- "ok": "2026-12-19T21:41:17.373346+09:00"
+ "ok": "2026-12-20T02:20:24.545928+09:00"
 }
